@@ -1,4 +1,4 @@
-# QuickTesting
+# QuickTest
 ## Features ของแอพฯ
 * สามารถลงชื่อเข้าใช้ผ่านFacebook
 * สามารถสร้างข้อสอบได้ (แบบปรนัย)
