@@ -80,7 +80,7 @@
 ## Video
 * Presentation **comming soon**
 * Review **comming soon**
-* Monkey **comming soon**
+* [Monkey Test](https://www.youtube.com/watch?v=0y55rI3i_W0)
 
 ## Play Store
 * **comming soon**
