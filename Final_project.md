@@ -78,7 +78,7 @@
 [QuickTest.APK](https://drive.google.com/file/d/1nx5UTLI02gonpz0gWxOfm3zFF7lLwF00/view)
 
 ## Video
-* Presentation **comming soon**
+* [Presentation](https://www.youtube.com/watch?v=tdHlI5k_HJU)
 * [Review](https://www.youtube.com/watch?v=6TE_-bTW-uk)
 * [Monkey Test](https://www.youtube.com/watch?v=0y55rI3i_W0)
 
